@@ -3,7 +3,7 @@
 I compared **client-side rendering (CSR)** in JavaScript/Angular projects with **server-side rendering (SSR) + CSR** using Brisa.
 The repo is divided by original course assignments and their corresponding Brisa implementations.
 
-### Assignment 5 (Pizza Ordering Webpage)
+### Proj 5
 
     cd /assmt5
     open index.html
@@ -12,7 +12,7 @@ The repo is divided by original course assignments and their corresponding Brisa
     # after installing Brisa,
         run: bun dev or: npm run dev
 
-### Assignment 11 (Contact Form)
+### Proj 11 
 
     cd /assmt11
     ng serve
@@ -21,7 +21,7 @@ The repo is divided by original course assignments and their corresponding Brisa
     # after installing Brisa,
         run: bun dev or: npm run dev
 
-### Assignment 13 (Square Root Game)
+### Proj 13 
 
     cd /assmt13
     ng serve
